@@ -2,6 +2,8 @@
 
 An interactive Streamlit app that turns uploaded PDF notes into key takeaways and fill-in-the-blank quizzes with answer checking and score tracking.
 
+<img width="1917" height="906" alt="img" src="https://github.com/user-attachments/assets/b46fe9f4-96b8-4081-a0f4-52e8a6bcc58b" />
+
 ## Features
 - **PDF Text Extraction:** Upload text-based PDFs and extract their contents directly in the browser.
 - **Key Sentences Summary:** Highlight core sentences from the document for quick revision.
